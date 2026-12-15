@@ -51,6 +51,10 @@ A real-time object detection system that detects pens using a custom-trained YOL
 ### Detection Result 3
 ![Output 3](Output%203.png)
 
+## Project Demonstration
+
+[Watch the real-time pen detection demo](demo.mp4)
+
 ## Results
 The system demonstrated real-time pen detection using a webcam with bounding boxes and confidence scores.
 
