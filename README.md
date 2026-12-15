@@ -40,6 +40,17 @@ A real-time object detection system that detects pens using a custom-trained YOL
 
 `python pen_detection.py`
 
+## Project Output
+
+### Detection Result 1
+![Output 1](Output%201.png)
+
+### Detection Result 2
+![Output 2](Output%202.png)
+
+### Detection Result 3
+![Output 3](Output%203.png)
+
 ## Results
 The system demonstrated real-time pen detection using a webcam with bounding boxes and confidence scores.
 
